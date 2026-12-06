@@ -1,0 +1,19 @@
+{
+  "name": "Hat Dive",
+  "short_name": "Hat Dive",
+  "description": "Retro & Kawaii Dual-Mode Pixel Art Arcade Dalış Oyunu",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#070b14",
+  "theme_color": "#070b14",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
